@@ -3,6 +3,8 @@ name: Bug report
 about: Report a reproducible problem
 ---
 
+# Bug report
+
 ## What happened
 
 ## Steps to reproduce

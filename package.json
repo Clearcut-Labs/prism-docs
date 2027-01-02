@@ -3,11 +3,9 @@
   "version": "0.1.0",
   "description": "Documentation index for Clearcut Labs software and research projects",
   "type": "module",
-  "main": "dist/index.js",
   "scripts": {
-    "lint": "markdownlint-cli2 '**/*.md' '#node_modules'",
+    "lint": "npx --yes markdownlint-cli2@0.18.1 '**/*.md' '#node_modules'",
     "test": "npm run lint",
     "build": "npm run lint"
-  },
-  "devDependencies": {}
+  }
 }

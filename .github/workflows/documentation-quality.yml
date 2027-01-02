@@ -6,13 +6,11 @@ on:
     paths:
       - "**/*.md"
       - "package.json"
-      - "tsconfig.json"
       - ".github/workflows/**"
   pull_request:
     paths:
       - "**/*.md"
       - "package.json"
-      - "tsconfig.json"
       - ".github/workflows/**"
   workflow_dispatch:
 
@@ -24,7 +22,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  markdown-and-typescript:
+  markdown:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -38,14 +36,5 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Install dependencies
-        run: npm install --ignore-scripts --no-audit --no-fund
-
-      - name: Check Markdown
-        run: npx --yes markdownlint-cli2@0.18.1 "**/*.md" "#node_modules"
-
-      - name: Type-check and build
-        run: |
-          npm run lint
-          npm test
-          npm run build
+      - name: Validate maintained documentation
+        run: npm run lint

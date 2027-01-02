@@ -31,18 +31,15 @@ No project is described here as independently qualified for production use. Proj
 
 ## Repository development
 
-This repository is a documentation index rather than a product runtime. It requires Node.js 22 or newer for the TypeScript checks.
+This repository is a documentation index rather than a product runtime. It requires Node.js 22 or newer for Markdown validation; this repository has no TypeScript application to compile.
 
 ```bash
 git clone https://github.com/Clearcut-Labs/prism-docs.git
 cd prism-docs
-npm install
 npm run lint
-npm test
-npm run build
 ```
 
-Use [CONTRIBUTING.md](../CONTRIBUTING.md) for documentation changes. Update links here only after confirming the destination exists and is the canonical guide.
+Use the repository [contribution guide](CONTRIBUTING.md) for documentation changes. Update links here only after confirming the destination exists and is the canonical guide.
 
 ## Organization policies
 

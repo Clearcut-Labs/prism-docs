@@ -1,7 +1,7 @@
 {
   "name": "@prismai-labs/prism-docs",
   "version": "0.1.0",
-  "description": "Documentation for Prism AI Labs",
+  "description": "Documentation index for Clearcut Labs software and research projects",
   "type": "module",
   "main": "dist/index.js",
   "scripts": {

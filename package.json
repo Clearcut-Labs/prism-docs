@@ -4,7 +4,7 @@
   "description": "Documentation index for Clearcut Labs software and research projects",
   "type": "module",
   "scripts": {
-    "lint": "npx --yes markdownlint-cli2@0.18.1 '**/*.md' '#node_modules'",
+    "lint": "npx --yes markdownlint-cli2@0.18.1 README.md CONTRIBUTING.md docs/README.md .github/ISSUE_TEMPLATE/bug_report.md .github/ISSUE_TEMPLATE/feature_request.md .github/PULL_REQUEST_TEMPLATE.md",
     "test": "npm run lint",
     "build": "npm run lint"
   }

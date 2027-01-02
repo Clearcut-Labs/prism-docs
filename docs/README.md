@@ -1,14 +1,16 @@
 # Documentation directory
 
-**Cross-project reference planning.** Keep product setup and behavior in the repository that owns them. Add an index entry when a maintained page has a clear owner.
+This directory contains planning notes for cross-project documentation. Product setup and behavior must remain in the repository that owns them. The links below point to canonical sources.
 
 ## Canonical references
 
 | Project | Reference |
 | --- | --- |
-| Prism AI | [Windows handbook](https://github.com/prismai-labs/Prism-Ai/tree/Main/docs) |
-| Prism Zero | [Validation record](https://github.com/prismai-labs/prism-zero/blob/main/VALIDATION.md) |
-| Prism SDK | [Usage and scope](https://github.com/prismai-labs/prism-sdk#usage-example) |
+| Prism AI | [Windows handbook](https://github.com/Clearcut-Labs/Prism-Ai/tree/Main/docs) |
+| Prism Zero | [Validation record](https://github.com/Clearcut-Labs/prism-zero/blob/main/VALIDATION.md) |
+| Prism Git Panic | [User guide](https://github.com/Clearcut-Labs/prism-git-panic/blob/main/docs/guide.md) |
+| Prism SDK | [Usage and scope](https://github.com/Clearcut-Labs/prism-sdk#usage-example) |
+| NEXORA | [Research handbook](https://github.com/Clearcut-Labs/nexora/blob/main/HANDBOOK/README.md) |
 
 ## Planned documentation structure
 
@@ -19,4 +21,4 @@ Add a page only when it has a clear owner and source of truth:
 - `developer/` — setup, testing, and contribution guidance shared across repositories
 - `operations/` — verified deployment, recovery, and maintenance runbooks
 
-No production deployment or hosted API is implied by this structure.
+No production deployment, hosted API, or support commitment is implied by this structure.

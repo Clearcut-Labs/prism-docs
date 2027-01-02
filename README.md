@@ -1,52 +1,50 @@
-<h1 align="center">Clearcut Labs Documentation</h1>
+# Clearcut Labs Documentation
 
-<p align="center">
-  <strong>The central index of maintained guides across Prism AI and Clearcut Labs open-source projects.</strong><br>
-  Maintained by <a href="https://github.com/clearcut-labs">Clearcut Labs</a>
-</p>
+A navigation index for maintained documentation across Clearcut Labs software and research projects. Product behavior, installation instructions, and release details stay in the repository that owns them; this repository links to those canonical sources.
 
-<p align="center">
-  <a href="https://github.com/clearcut-labs/Prism-Ai"><img src="https://img.shields.io/badge/Flagship-Prism_AI-7c3aed?style=flat-square" alt="Prism AI"></a>
-  <a href="https://github.com/clearcut-labs/Prism-Ai/tree/Main/docs"><img src="https://img.shields.io/badge/Docs-Handbook-0284c7?style=flat-square" alt="Handbook"></a>
-</p>
+## Start by task
 
-<p align="center">
-  <a href="#start-by-task">Start by Task</a> •
-  <a href="#project-map">Project Map</a> •
-  <a href="https://github.com/clearcut-labs/Prism-Ai">Prism AI</a>
-</p>
-
----
-
-## Start by Task
-
-| I want to… | Guide |
+| I want to… | Start here |
 | --- | --- |
-| Install **Prism AI** on Windows | [Installation](https://github.com/clearcut-labs/Prism-Ai/blob/Main/docs/installation.md) |
-| Complete a first research session | [First session](https://github.com/clearcut-labs/Prism-Ai/blob/Main/docs/first-session.md) |
-| Explore the browser workspace | [Browser guide](https://github.com/clearcut-labs/Prism-Ai/blob/Main/docs/browser-demo.md) |
-| Write a LaTeX document | [LaTeX workflow](https://github.com/clearcut-labs/Prism-Ai/blob/Main/docs/latex-workflow.md) |
-| Use a local model (Ollama) | [Ollama guide](https://github.com/clearcut-labs/Prism-Ai/blob/Main/docs/local-models.md) |
+| Install the Prism AI Windows application | [Windows installation guide](https://github.com/Clearcut-Labs/Prism-Ai/blob/Main/docs/installation.md) |
+| Complete a first research session | [Prism AI first session](https://github.com/Clearcut-Labs/Prism-Ai/blob/Main/docs/first-session.md) |
+| Explore the Prism AI browser preview | [Browser workspace guide](https://github.com/Clearcut-Labs/Prism-Ai/blob/Main/docs/browser-demo.md) |
+| Use local models with Ollama | [Local models guide](https://github.com/Clearcut-Labs/Prism-Ai/blob/Main/docs/local-models.md) |
+| Understand Prism Zero's validation boundaries | [Prism Zero validation notes](https://github.com/Clearcut-Labs/prism-zero/blob/main/VALIDATION.md) |
+| Recover a commit from a local Git reflog | [Prism Git Panic user guide](https://github.com/Clearcut-Labs/prism-git-panic/blob/main/docs/guide.md) |
+| Use the Prism SDK URL helper | [Prism SDK usage example](https://github.com/Clearcut-Labs/prism-sdk#usage-example) |
+| Read about NEXORA and its proposed research | [NEXORA handbook](https://github.com/Clearcut-Labs/nexora/blob/main/HANDBOOK/README.md) |
 
----
+## Project map
 
-## Project Map
+| Project | Scope | Status |
+| --- | --- | --- |
+| [Prism AI](https://github.com/Clearcut-Labs/Prism-Ai) | Windows-first research and writing workspace. | Development release; Windows qualification is incomplete and the installer is not code-signed. |
+| [Prism AI Web Workspace](https://github.com/Clearcut-Labs/pr) | Browser entry point for the Prism AI preview. | Preview and redirect surface, not the Windows application. |
+| [Prism Zero](https://github.com/Clearcut-Labs/prism-zero) | Offline-first candidate verification and local dataset curation. | Active development; configured checks do not establish general correctness. |
+| [Prism Git Panic](https://github.com/Clearcut-Labs/prism-git-panic) | Read-only-first local Git reflog recovery CLI. | Early-stage CLI; review the safety contract before use. |
+| [Prism SDK](https://github.com/Clearcut-Labs/prism-sdk) | TypeScript helper for normalizing and joining endpoint URLs. | Early-stage, version 0.1.0. |
+| [NEXORA](https://github.com/Clearcut-Labs/nexora) | Research into Capability-Constructive Intelligence. | Research only; no working AI system or benchmark results are published. |
+| [Clearcut Labs shared files](https://github.com/Clearcut-Labs/.github) | Organization profile, brand assets, and community policies. | Organization-wide reference. |
 
-<details open>
-  <summary><strong>All Clearcut Labs Repositories & Entry Points</strong></summary>
+No project is described here as independently qualified for production use. Project status can change; check the owning repository and its release notes before relying on a build.
 
-| Project | Documentation Entry |
-| --- | --- |
-| **[Prism AI](https://github.com/clearcut-labs/Prism-Ai)** | [Windows handbook](https://github.com/clearcut-labs/Prism-Ai/tree/Main/docs) |
-| **[Prism Zero](https://github.com/clearcut-labs/prism-zero)** | [Validation record](https://github.com/clearcut-labs/prism-zero/blob/main/VALIDATION.md) |
-| **[Prism Git Panic](https://github.com/clearcut-labs/prism-git-panic)** | [User guide](https://github.com/clearcut-labs/prism-git-panic/blob/main/docs/guide.md) |
-| **[Prism SDK](https://github.com/clearcut-labs/prism-sdk)** | [Usage example](https://github.com/clearcut-labs/prism-sdk#usage-example) |
-| **[Web Workspace (`pr`)](https://github.com/clearcut-labs/pr)** | [Local setup](https://github.com/clearcut-labs/pr#quick-start) |
+## Repository development
 
-</details>
+This repository is a documentation index rather than a product runtime. It requires Node.js 22 or newer for Markdown validation; this repository has no TypeScript application to compile.
 
----
+```bash
+git clone https://github.com/Clearcut-Labs/prism-docs.git
+cd prism-docs
+npm run lint
+```
 
-<p align="center">
-  <sub>Maintained by <a href="https://github.com/clearcut-labs">Clearcut Labs</a> · Built by <a href="https://github.com/akahn30">@akahn30</a></sub>
-</p>
+Use the repository [contribution guide](CONTRIBUTING.md) for documentation changes. Update links here only after confirming the destination exists and is the canonical guide.
+
+## Organization policies
+
+- [Contribution guide](https://github.com/Clearcut-Labs/.github/blob/main/CONTRIBUTING.md)
+- [Security policy](https://github.com/Clearcut-Labs/.github/blob/main/SECURITY.md)
+- [Code of Conduct](https://github.com/Clearcut-Labs/.github/blob/main/CODE_OF_CONDUCT.md)
+
+Clearcut Labs · Focused software. Clear thinking.

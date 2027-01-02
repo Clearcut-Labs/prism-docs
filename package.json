@@ -1,16 +1,9 @@
 {
   "name": "@prismai-labs/prism-docs",
   "version": "0.1.0",
-  "description": "Documentation for Prism AI Labs",
+  "description": "Documentation index for Clearcut Labs software and research projects",
   "type": "module",
-  "main": "dist/index.js",
   "scripts": {
-    "build": "tsc -p tsconfig.json",
-    "lint": "tsc --noEmit",
-    "test": "node --test"
-  },
-  "devDependencies": {
-    "@types/node": "^22.0.0",
-    "typescript": "^5.7.0"
+    "lint": "npx --yes markdownlint-cli2@0.18.1 README.md CONTRIBUTING.md docs/README.md .github/ISSUE_TEMPLATE/bug_report.md .github/ISSUE_TEMPLATE/feature_request.md .github/PULL_REQUEST_TEMPLATE.md"
   }
 }
